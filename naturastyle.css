@@ -1,5 +1,5 @@
 body {
-    background-image: img src(Solarpunk.jpg);
+    background-image: url('Solarpunk.jpg');
     background-size: 105%;
     background-repeat: repeat-y;
     background-color: rgb(157, 224, 81);
