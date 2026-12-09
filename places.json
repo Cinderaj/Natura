@@ -1,0 +1,409 @@
+[
+    {
+        "Number": "1",
+        "Name": "Natura Central",
+        "onMap": "Just right of dead center",
+        "Habitat": "City, sub-tropical, jungle",
+        "Description": "The largest city, with only Sheer city rivaling it in size. It has magnificent solarpunk architecture, with plants dripping from overhangs, balconies, and snaking up walls. Buildings have their own microclimates and there are species endemic to certain blocks. The skyscrapers are so much larger than the ones on earth that they are considered megastructures. Natura Central’s habitation has multiple levels, with streets not just at the foot of buildings, but at regular upper intervals as well. Natura has the infrastructure for trams and some places even have floating bridges and crosswalks. The upper class live in the tallest and generally newest buildings and the lower class tend to live in the suburbs or in the depths of the city. At floor level in some parts the climate is even different. It’s darker, rainier, and has shade-loving vegetation. The bricks are grey and blue rather than the browns of the mid-levels and bright flaxens of the upper levels. Instead of some streets there’s waterways crisscrossed by old bridges covered in moss and algae. Natura Central’s history includes the networks of these ancient waterways and old sewers that pass under buildings. If you know the way, you can get anywhere from the water. The architecture of the larger buildings are built directly on top of the old, creating layers of progressively older architecture as you go down. Many suburbs are old and maze-like as well. One can get easily lost in the wilder, quieter, parts. There’s a dense, sprawling marketplace that has anything and everything, as is advertised with brilliant blue hologram technology. It has a magnificent boardwalk and heavily used harbor. It has a large spaceport, though Sheer City’s is larger. Natura Central is where the leaders of Natura, the Apex, meet and discuss current affairs. Natura Central has a subtropical climate and is fringed by forest. (Its size is exaggerated on the map.) Although originally founded in the fifth age, much of the city was destroyed per apocalyptic event, abandoned, and then returned to."
+    },
+    {
+        "Number": "2",
+        "Name": "Sheer City",
+        "onMap": "Peninsula on the upper right",
+        "Habitat": "City, northern",
+        "Description": "The second-largest city on Natura, Sheer City is a cold, cyberpunk metropolis. It sits on a peninsula, most of which is artificial. Parts of the city jut above the ocean with support pillars extending to the seafloor. There are buildings under the waves, and the most expensive are made of glass and exist shallowly underwater. Unlike in Natura Central, the elite class are below, not above. Sheer city is vibrant with holograms and lights. Like most naturan cities, there are plants in nearly every corner, though Sheer City is not as overgrown, nor as old. It was founded recently, in the eighth age."
+    },
+    {
+        "Number": "3",
+        "Name": "Starfish Shores",
+        "onMap": "Central right",
+        "Habitat": "Beach",
+        "Description": "A tropical region full of soft sand, beautiful sunsets, palm trees, and most notably, starfish of all different shapes and colors. It’s one of the most populated places on Natura. Starfish City proper has seemingly endless docks and boardwalks. A lot of famous Naturans are from Starfish Shores, and many movies are filmed here- another reason for its name. Starfish Shores has colorful festivals, carnivals, and brightly painted buildings in shades of blues. It also has rough edges, in that this is where pirates and criminals tend to converge at night. Some landmarks include Shipwreck Rock, which is a tall rock with an entire galleon impaled upon it. It’s a mystery how it happened, but it could have been due to a particularly rough storm. Another landmark are the striped beaches of multicolor sand, which stretch northwards as Starfish Shores transitions to Winding Canyons. Some of Starfish Shores is bordered by the Cryptic Mountains to its north. The main river that flows through the middle of Starfish Shores is the Coral River, which originates from Winding Canyons."
+    },
+    {
+        "Number": "4",
+        "Name": "Winding Canyon",
+        "onMap": "Upper left",
+        "Habitat": "Mesa, canyon, desert",
+        "Description": "The Coral River cuts through the red sandstone mesa, forming a canyon nearly the entire length of the region. Winding Canyons is mostly cut off from other places by the Coral Mountains that surround it. Other natural formations include stone arches, hoodoos, and buttes. There are over a hundred different species of cacti native to Winding Canyon. Naturans have lived in the canyon and the surrounding Mesa since before the fourth age, and old art can be seen carved or painted on some caves. It’s possibly the oldest confirmed record of Naturan Civilization. Homes are carved into the rock itself. There are entire towns of carved stone that are thousands of years old. The largest settlement, called Winding City, is primarily composed of adobe, stacks onto itself as it covers a cliffside. Winding Canyon has a vibrant artist community, and has many colorful murals, pottery, and bright flags."
+    },
+    {
+        "Number": "5",
+        "Name": "Mangrove Estuary",
+        "onMap": "Central right",
+        "Habitat": "Mangroves / swamp",
+        "Description": "Mangrove Estuary is a brackish swampland adjacent to Hidden Temple, with the Cryptic Mountains to its north. Towns are built on docks and platforms with interconnected rope bridges. The rivers are used instead of roads, and all Naturans that live here own a boat of some sort. Addresses include the names of rivers for this reason. The main river is simply called Mangrove River. Don’t go here if you have a shellfish allergy. So many fried clams…"
+    },
+    {
+        "Number": "6",
+        "Name": "Hidden Temple",
+        "onMap": "Central right, adjacent to Natura Central",
+        "Habitat": "Tropical rainforest",
+        "Description": "Thousands of years of trees and vines have grown over the ancient fourth-age ruins of the Hidden Temple. The name is actually misleading, and implies only a singular temple, but there are ruins covered in figs and banyans all over, and only one temple. Naturans returned to Hidden Temple in the eighth age, and buildings and homes have been built into the ruins and trees themselves, with holes in ceilings and missing walls filled in with wood and covered with mud and leaves, making transitions and patch jobs seamless and looking as if the place had always looked like that. Pots and vases made from river clay are used as storage more often than wooden crates, as they don’t rot in the wet rainforest environment. Fried food is plentiful here, especially fried plantains. It is here that portal technology was rediscovered, with the portal crystals sealed in a crypt in the region’s (only) hidden temple."
+    },
+    {
+        "Number": "7",
+        "Name": "Red Woods",
+        "onMap": "Central right, left of Winding Canyons",
+        "Habitat": "Redwood forest, temperate rainforest",
+        "Description": "Red Woods is known for its Redwood trees that grow so tall that the air is thinner at their canopies. Treehouses, platforms, and bridges crisscross the landscape into a multi-level metropolis that rivals Natura Central in complexity despite being much smaller. It has the third largest population of land-dwelling Naturans. The kingdom of Red Woods is actually rather old, and old stone castles and stronghold ruins rise from the mists. The region used to have intense rivalry from neighboring kingdoms at the start of the eighth age, but as time progressed and wildfires burned, so did strife. The current Red Woods are a united kingdom of arbor under the Thrushura apex. If there are secrets, the Thrushuras know. They are the eyes and ears of Natura, and are always connected to their communication network."
+    },
+    {
+        "Number": "8",
+        "Name": "Shiver Mountain",
+        "onMap": "Upper middle",
+        "Habitat": "Alpine forest, steppe, Himalaya-like mountain range",
+        "Description": "Shiver Mountain is the largest (both height and length) in the entire Impassable Mountain range that spans across the entire northern edge of the supercontinent. In fact, it’s the tallest mountain on Natura (with its base above sea level). It’s the fifth most populous region for land-dwelling Naturans, and was first settled as early as the sixth age (though not continuously inhabited per apocalyptic event). Homes are stone or are carved into the mountain itself, and are decorated with carvings and colorful flags. Livestock frolic in high pastures. The roads are all cobbled. Small villages dot the whole mountain here and there. The highest villages only consist of temporary tents, and exist to aid those looking to climb to the top or by climate scientists and astronomers working at the Shiver Mountain Observatory, built in the eighth age, but surrounding ruins suggest there were earlier iterations of the telescope dating back to the sixth age. Much of the mountain is covered in glaciers, and there are extensive ice caves. The mountain also has quite a few hot springs. Bamboo also grows here, which is odd because Bamboo Hills is in the opposite hemisphere. The species on Shiver Mountain is actually a different species of grass that convergently evolved to look like bamboo."
+    },
+    {
+        "Number": "9",
+        "Name": "Acacia Savanna",
+        "onMap": "Central left",
+        "Habitat": "Savanna, grassland, sparsely wooded",
+        "Description": "This expansive savanna has not a single paved road or skyscraper despite its large population. It also has a surprisingly large cave system with unique cave fish. The Two Crystals River runs across the region, bringing fresh water from the north. Homes are made of sandstone and are brightly painted."
+    },
+    {
+        "Number": "10",
+        "Name": "Verdant Bayou",
+        "onMap": "Upper middle",
+        "Habitat": "Swamp",
+        "Description": "Verdant Bayou is a lush swampland and the largest on the planet. It surrounds the Natura River to where it forks and borders Natura Central. Massive willow and cypress twist and loom in Verdant Bayou’s landscape. Ancient stones with glowing runes mark paths between pools. These stones are believed to be even older than the third age and could have predated Naturan Civilization entirely, making them precursor structures. The Naturans know very little about the precursors. They think the runestones are protective. Some theorize on the use of Color Elemental magic- wild magic that powers them. Similar stones can also be found on Mist Island. Verdant Bayou also has a massive fifth-age temple, covered in moss and half-sunken into the bog. Water cascades down it in steps, and lilypads float in its pools. Engrained in the dark stone are blue crystals that glow faintly. These crystals are confirmed to be protective. Beneath the temple is an ancient fifth-age city, which is in ruins. It connects to Underground Town, so it’s theorized that the inhabitants escaped into the tunnels during the siege that caused it to be abandoned. Modern buildings in Verdant Bayou are wood, with colorful sloping roofs topped with weathervanes and colorful awnings. They’re often decorated with nets and buoys. Wooden pathways connect homes. It’s a lot like Mangrove Estuary, but the canopy is darker and the water is fresh, not brackish. Snails and other mollusks are commonly eaten here."
+    },
+    {
+        "Number": "11",
+        "Name": "West Woods",
+        "onMap": "Central middle, left of Natura Central",
+        "Habitat": "Temperate forest, rolling hills",
+        "Description": "The West Woods are most known for their brilliant autumn foliage. The trees here are smaller, and the region used to be clear cut for farming, but has since grown back. Old stone walls from property lines snake through the woods. There are still fields that do interrupt the landscape, each with a red barn and pastures. The region is known for its maple syrup and cheese. The towns are small with small businesses. The West Woods are rather rugged with hills and mountains, though not as tall as the other Divinia Mountains in the range (it looks flat on the map. It isn’t). The locals have a direct say in the politics, and towns are governed by a board of elected officials. No Apex has jurisdiction over the West Woods, and the region is their own enclave. Oddly, they have some of the most advanced research labs on the planet and some of the best schools… but those are difficult to apply for, even if they’re not as expensive as the ones on Mystic Island. The West Woods are also known for paranormal happenings, even more so than the East Woods and Winding Canyon."
+    },
+    {
+        "Number": "12",
+        "Name": "Tropic Digs",
+        "onMap": "Central right, above Starfish Shores",
+        "Habitat": "Tropical forest",
+        "Description": "Earthquakes originating from the Cryptic mountains revealed the massive bones of extinct creatures that once wandered Natura in the first age. In addition, there are also bleached old marble buildings that date back to the fourth age, just like Ancient Ruins. Archeologists in the region have shown special interest, and there has been a settlement in the tropical, mountainous forest ever since. Settlements have been set up in some of the ruins, and some new buildings have been erected that are made of the same materials to match the style. There are also some buildings that are made, in part, of the bones of the massive extinct creatures. (Yes, they’re THAT big.)"
+    },
+    {
+        "Number": "13",
+        "Name": "Taiga Hollows",
+        "onMap": "Top right",
+        "Habitat": "Taiga forest",
+        "Description": "Taiga Hollows is the forest at the edge of the world, and it’s said that it’s where the boundary between the living dimension and the dimension of dreams is very thin. Spirits drift in heavy fog and through the ghost towns that have been abandoned. Pharrupts attempt to invade at the edges here, where the shadows are darkest and when the sun doesn’t rise. Which, for context, is winter. Taiga Hollows is in a polar region. The largest tree in Icy Barrens isn't the last tree that far north because Taigia Hollows is further north. Its forests are just protected by the Impassible Mountains. Taiga Hollows isn’t so abandoned, either. There are numerous small towns. It’s just that there are a large number of abandoned places in the region. Buildings are typically log cabins or made of stone. Also in Taiga Hollows are the lichen forests. Massive species of lichens grow over the northernmost rocks and in valleys in the Impassable Mountains. Their spore stalks can grow as tall as trees."
+    },
+    {
+        "Number": "14",
+        "Location Name": "Icy Barrens",
+        "onMap": "Upper left to upper middle",
+        "Habitat": "Tunda, taiga forest",
+        "Description": "Beyond the Impassable Mountains, Icy Barrens stretches to the north pole, unclear where the land ends and frozen ocean begins. The southernmost parts are in the valleys of mountains, where fir and spruce trees crowd for space. After that, there’s just white and the northernmost tree- a towering monolith of a fir, possibly thousands of years old, kept alive by the crystals growing at its base. Buildings and structures here are either made of stone quarried from the mountains (or carved into the mountains), or made of ice that never melts. Icy Barrens is also called The Kingdom of Eternal Frost for this region, and is looked after by royalty, -er, the Northern Foxura Apex. The castle is called the Northern Keep and is carved into the last mountains. It has an army called The Hoarfrost Division, which keeps the Pharrupts at bay. Icy Barrens, despite how open, is one of the most guarded regions on Natura, and despite attempts, no Pharrupts can colonize the north."
+    },
+    {
+        "Number": "15",
+        "Name": "Alpine Heights",
+        "onMap": "Top center-left, above Natura Lake",
+        "Habitat": "Alpine forest",
+        "Description": "Alpine Heights is one of the most isolated communities on Natura. It’s known for its humility and serenity. Livestock thrives in the quaint high pastures on the slopes of the western Impassable Mountains. Homes are made of stacked stone. You don’t hear much from the cities out here, and there is no light pollution to speak of. Scientists from the Shiver Mountain observatory are looking to build another observatory here."
+    },
+    {
+        "Number": "16",
+        "Name": "Paw Island",
+        "onMap": "Top middle, within Natura Lake",
+        "Habitat": "Northern island",
+        "Description": "Paw island is actually an archipelago in Natura Lake. Each island is a mid-sized town of passionate locals who think that the neighboring Natura Lake City is too loud and too bright. Paw island is a popular tourist spot for fishing, camping, and hiking on Paw Island Peak. The locals hate the tourists too, but admit they bring in money. They also complain that the island gets colder every year, but that’s probably because they spend so much time ice fishing."
+    },
+    {
+        "Number": "17",
+        "Name": "Natura Lake",
+        "onMap": "Top middle",
+        "Habitat": "Freshwater lake",
+        "Description": "Natura Lake is the largest freshwater lake on the planet, and its watershed feeds half the supercontinent. When looking directly across the lake at most angles, the far shore isn’t even visible. The lake has one of the largest aquatic and semi-aquatic Naturan communities. Aquatic homes and structures are typically elaborate “sand” (mud) castles, and decorated liberally with shells as well as tiling. Natura Lake City is brightly lit enough to make the surface of the lake glow at night in some places, and there are holograms everywhere. The semi-aquatic Naturans live in homes at the top floor of apartment buildings that descend all the way down. Natura Lake City has an aquatic-cyberpunk vibe, and is rather reminiscent of Sheer City, which actually took inspiration, as Natura Lake City is actually slightly older. The lake has many islands, as well, the most notable includes Paw Island. Natura Lake is a rather deep lake, with a max depth of about 2000 feet and an average depth of 300 feet."
+    },
+    {
+        "Number": "18",
+        "Name": "Star Mountain",
+        "onMap": "Central left, right of Flowerful fields",
+        "Habitat": "Crystal-covered mounatin, temperate to alpine forest",
+        "Description": "Star Mountain is the tallest mountain in the Divinia mountain range, which is interrupted by the Divinia River. Massive crystals spike up from the terrain, and some of the river flows into Meteor Lake, which was created by an asteroid impact. (Not visible on the map, behind Star Mountain.) Star Mountain is where elemental energy is the strongest. The Naturans here have been living alongside magic for generations. The fruit that grows here has a crystalline sheen, and the waters are pure. Beneath Star Mountain is The Core: a massive elemental crystal that’s been there since the first age. It’s the reason why Natura has so much magic."
+    },
+    {
+        "Number": "19",
+        "Name": "Crystal Dunes",
+        "onMap": "Middle",
+        "Habitat": "Desert",
+        "Description": "Surrounded on all sides by the Crystal Mountains, Crystal Dunes is an old, vast desert, with few oases. The architecture is old sandstone, and much of it is worn from time. It was first settled in the Fourth Age and was seen as the last bastion from the Fire Giants. It was not immune when they came. The primary settlement in the region, Desert Oasis, is a thriving city in the present age, having been resettled in the Eighth Age for archaeological purposes like Ancient Ruins. There is a magnificent castle with an extravagant tropical garden, which is home to the married Scorpion and Cobra Apex."
+    },
+    {
+        "Number": "20",
+        "Name": "Bamboo hills",
+        "onMap": "Bottom center",
+        "Habitat": "Bamboo forest, cloud forest",
+        "Description": "A mountainous place shrouded in mists and with many small villages, many of which are built upon steep hills. The forests are old, and the locals claim magic and protective forest spirits thrive in the vast wildernesses. Where there is settlement, there are vast fields of rice. To the south, the World’s Edge Mountains separate the region from Natura’s frozen south pole."
+    },
+    {
+        "Number": "21",
+        "Name": "Ouzillia Pond",
+        "onMap": "Central bottom right, within Bamboo Hills",
+        "Habitat": "Freshwater pond",
+        "Description": "Ouzillia Pond is actually a small lake, with an average depth of 15 feet and a max depth of 25. It’s a small town, and Naturans live around it rather than in it. The place is mostly a nature reserve and camping ground."
+    },
+    {
+        "Number": "22",
+        "Name": "Ouzillia River",
+        "onMap": "Central bottom right, connected to Wylie Waterfall and Ouzillia pond",
+        "Habitat": "Freshwater river",
+        "Description": "A fast-moving river with deep pockets and some rapids. It leads to the sea via Wylie Waterfall. Crystals shimmer between rocks. Many Naturans live around the river and depend on it for food, even more so than the pond upstream."
+    },
+    {
+        "Number": "23",
+        "Name": "Wylie Waterfall",
+        "onMap": "Lower central right, right of Bamboo Hills",
+        "Habitat": "Waterfall, freshwater to brackish river delta",
+        "Description": "Wylie waterfall isn’t one of the largest waterfalls, but is more famous in that the cliffs were originally formed by an asteroid impact crater. The rocks of the cliffs as well as the soil are an odd light purple color due to crystal in the rocks. Some large crystal veins of teal and purple glint in the light. Willows with oddly teal leaves droop over the waters. Wylie waterfall is the output of Ouzillia River, which comes from Ouzillia Pond. Naturans live in the cliffs, but it’s a somewhat small population. There are a disproportionate number of Naturans and Urapips with white or albino coloration, as well as a sizable number of elementals. Something about Wylie Waterfall is more magical than other places, possibly due to the meteorite in the center of the crater, deep under the waves. The rocks are engraved with spirals and stalagmites spire skywards."
+    },
+    {
+        "Number": "24",
+        "Name": "Skipping Stone Islands",
+        "onMap": "Central right, right of Crystal Dunes, above Wylie Waterfall",
+        "Habitat": "Sand bar, beach",
+        "Description": "The Skipping Stone islands are a mysterious set of sandbars close to Wylie Waterfall. They’re surprisingly rocky and covered in pebbles. They actually used to be one island, but it was divided during a hurricane. The shore nearby is rugged sandstone, also shaped by the same weather event. There’s an old hatch on the north island. It’s unknown where it leads."
+    },
+    {
+        "Number": "25",
+        "Name": "Kelp Cove",
+        "onMap": "Middle, below Natura Central in water",
+        "Habitat": "Kelp forest",
+        "Description": "The aquatic parts of Natura Central extend into Kelp Cove, and the harbor is always crowded with boat traffic. Further out, however, the kelp forests thrive, and half-floating towns and cities drift in the current- structures that would normally float at the surface anchored by chains too short for them to breach… Well, mostly. The semi-aquatic Naturans due have floating raft homes anchored normally. Kelp Cove is connected to an extensive underwater cave system that reaches almost all across the oceans and into the rivers… not to mention the waterways of Natura Central. The strong currents in these caves make them efficient to travel through… if you have gills. There are also a ton of shipwrecks in Kelp Cove, which have been repurposed and converted into usable spaces for aquatic Naturans. Kelp Cove is the region with the largest oceanic Naturan population, though its cities are not as populous as Deep End City."
+    },
+    {
+        "Number": "26",
+        "Name": "Quinola Shallows",
+        "onMap": "Central right, below Mangrove Estuary, in water",
+        "Habitat": "Seagrass meadow",
+        "Description": "Shallow ocean waters of rolling fields of seagrass. It’s located just south of Mangrove Estuary. Quinola Shallows is primarily home to peaceful semi-aquatic Naturans that live on floating raft homes or homes on stilts. There used to be a Quinola Island, but it was swallowed into the sea, and only some of the houses remain, perched above the water. Quinola Shallows has a slight rivalry with Mangrove Estuary, since their trash ends up in Quinola. Very annoying."
+    },
+    {
+        "Number": "27",
+        "Name": "Refreshing reef",
+        "onMap": "Central right, below Starfish Shores, in water",
+        "Habitat": "Coral reef",
+        "Description": "The Refreshing Reef is a colorful paradise of labyrinthine paths and coral tunnels. The bright colors coupled with all the holographic signs and screens of a seapunk Naturan civilization make the place very disorientating, even more so than Natura Lake City, whose color palette consists of cooler tones rather than all of them. Refreshing Reef is known for its bubbly iconography and seahorse mascot. The locals are carefree and friendly, though neighbors warn to not let their guard down and the alien invasion is happening just an ocean away. The Dolphinura apex, the leader of the region, is infuriatingly blissful."
+    },
+    {
+        "Number": "28",
+        "Name": "Desert Isle",
+        "onMap": "Central right, small, between Mangrove Estuary and Hibiscus Island",
+        "Habitat": "Tropical, beach",
+        "Description": "A tiny island where Naturans like to gather for beach and yacht parties. There are no permanent settlements on the barely-there island."
+    },
+    {
+        "Number": "29",
+        "Name": "Hibiscus Island",
+        "onMap": "Central left, between Lava Island and Mangrove Estuary",
+        "Habitat": "Tropical volcanic island",
+        "Description": "A tropical island paradise with a dormant volcano. It’s actually part of the Lava Island archipelago, but is no longer in the hotspot. Hibiscus Island is lush and humid, and is most known for its giant hibiscus flowers. There is a community living on the island and it’s a popular tourist spot. Almost too popular…"
+    },
+    {
+        "Number": "30",
+        "Name": "Lava Island",
+        "onMap": "Central right",
+        "Habitat": "Volcanic",
+        "Description": "Lava Island is a large volcanic island that is actively expanding by spewing lava into the sea. It lies on the edge of a fault line. It once had a settlement. Once. But that burned down. There are still docks here and tourists come frequently, but smoke from the volcanoes is an active health risk, and you always need to watch for lava flows. There is only one Naturan crazy enough to live here permanently, and the fumes must have gotten to their head."
+    },
+    {
+        "Number": "31",
+        "Name": "Deep End",
+        "onMap": "Bottom right",
+        "Habitat": "Oceanic vents, trench",
+        "Description": "A settlement along an oceanic ridge in the Great Natura Ocean. Settlements are carved into the rock cliffs or are made of the old calcium carbonate shells of sea creatures and fringe deep sea vents. The Naturans that live down here are… different. Different so that they’re their own subspecies. The only Naturan types that are found down there are isopoduras, octopusuras, craburas, and very few sharkuras. The cities are lit by a bioluminescent species called the Glow Urchin. Despite the desolate location, the Deep End region holds the largest singular aquatic Naturan settlement, Blue City. (The other regions have larger populations, but are more spread out between more numerous smaller cities.) Deep End Naturans are known to be apocalypse preppers, and believe another one will inevitably come. Founded in the fifth age by Naturans fleeing apocalypse, Deep End is the oldest continuously populated city on the planet, and that’s due to it being unreachable. It still has fifth age architecture in the oldest places."
+    },
+    {
+        "Number": "32",
+        "Name": "Rustic Outback",
+        "onMap": "Upper right, largest island",
+        "Habitat": "Outback, forest, scrubland",
+        "Description": "The largest island in the Rustic archipelago. It hosts the ancient Rustic mountains and has scrubland forests and shimmering waterfalls where there isn’t outback. It was founded as early as the sixth age and was unaffected by the plague that ended it. (Though it was affected by the seventh age extinction. Mostly.)  Rustic Outback is infamous for its hazardous wildlife lurking in every corner, and the only thing more dangerous are the locals."
+    },
+    {
+        "Number": "33",
+        "Name": "Bedrock Island",
+        "onMap": "Central right, partially surrounded by the larger Rustic Outback",
+        "Habitat": "Mesa, spare forest",
+        "Description": "An active fossil-digsite. It was likely an oceanic volcano, but it has long since eroded. It used to be mined extensively before the fossils were discovered."
+    },
+    {
+        "Number": "34",
+        "Name": "Aloe Island",
+        "onMap": "Upper right, small, between Winding Canyons and Rustic Outback",
+        "Habitat": "Desert, mesa",
+        "Description": "Although seemingly dead and dry, this island turns into a lush paradise when it rains. Although there are old stone walls, the island is currently uninhabited. There used to be a high-security prison on the island, but it has been abandoned. Some say it’s haunted."
+    },
+    {
+        "Number": "35",
+        "Name": "Forgotten Rails",
+        "onMap": "Upper right, partially surrounded by Winding Canyons",
+        "Habitat": "Desert, scrubland",
+        "Description": "Forgotten Rails is a small desert island in the Rustic Archipelago, close to Winding Canyons. It was originally where the first train station was, and there was extensive mining there, but it has since moved elsewhere. Old trains stand rusting to the tracks and the island is abandoned. The place currently serves as a wildlife preserve, and individuals can go hiking or camping there."
+    },
+    {
+        "Number": "36",
+        "Name": "High Seas",
+        "onMap": "Top right, below Sheer City",
+        "Habitat": "Open ocean",
+        "Description": "Drifting as flotsam in the Great Natura Ocean, High Seas is an oasis of civilization in the vast sea, and is always on the move. (Though due to currents, it tends to follow the same circular course.) The settlement consists of connected rafts  and buoys. The buildings intended for aquatic and semi-aquatic Naturans hang from the rafts rather than rest on top. (Mostly.) High Seas is actually rather difficult to find. Its drifting is actually not completely random and current-dependent, as its trajectory and path are carefully monitored by the town’s select board, and redirected with sails so that it never comes ashore or avoids the worst storms."
+    },
+    {
+        "Number": "37",
+        "Name": "Icy Seas",
+        "onMap": "Top right corner, top left corner, whole upper border of map",
+        "Habitat": "Polar ocean",
+        "Description": "The Icy Seas are the frozen northern oceans, but settlements are scattered. Despite the serene look of drifting icebergs and sluggish waves, Icy Seas is anything but calm and quiet. The ice is always groaning, glaciers thunder down as they break off into the sea. Aquatic and semi-aquatic Naturans that live there are rugged and adaptable. Most don’t even have permanent addresses, as shelters are carved from icebergs. The largest and most permanent settlement in the Icy Seas region is located in the Glacier Canal, which is between Glacier Island and the mainland. It’s shallower here, and homes and structures are carved in the rocks instead. Colorful flags on buoys indicate its location to those above the waves."
+    },
+    {
+        "Number": "38",
+        "Name": "Glacier Outpost",
+        "onMap": "Top left",
+        "Habitat": "Northern ocean, tundra",
+        "Description": "A cold, northern settlement with cheery orange brick buildings that contrast the dreary weather. Has an extensive harbor and a large fleet of ice-breaking ships. Also junipers. Lots of junipers."
+    },
+    {
+        "Number": "39",
+        "Name": "Mystic harbor",
+        "onMap": "Upper left, island below Glacier Outpost",
+        "Habitat": "Northern island, beach",
+        "Description": "A medium-sized island settlement with multiple lighthouses and fishy cuisine. It has one of the best schools on the planet, Harbor Academy. Mists constantly fog the landscape. The buildings have oddly ornate trimmings and shingled roofs. The roads are cobbled as well. Signs are typically traditional and not holograms. The island is rather old-fashioned."
+    },
+    {
+        "Number": "40",
+        "Name": "Bog circle",
+        "onMap": "Upper left",
+        "Habitat": "Peat bog",
+        "Description": "Watch your step! Not all of the ground here is solid. Best to stay on the beaten path, er- docks. All buildings are on stilts hammered into the mud at the bottom of the bog. Nonetheless, everything will sink down eventually, so there is constant upkeep to keep the place afloat. The settlement is so named because of its circular layout around the deepest part of the bog where there is no peat cover. Bog Circle is known for its many species of carnivorous plants, fungi, and bioluminescent species. Also bog bodies, but we don’t talk about those."
+    },
+    {
+        "Number": "41",
+        "Name": "Flowerful Fields",
+        "onMap": "Upper mid left",
+        "Habitat": "Temperate forest and fields filled with wildflowers",
+        "Description": "Flowerful Fields is actually a subregion of Emerald Plains, but don’t say that to the locals. It’s a region of seemingly endless wildflowers, orchards, and gardens. At night, they twinkle with multicolored artificial lights as well as fireflies and crystals. There are flowers that bloom here even in the winter. While most homes and structures are wooden with massive glass windows, others are built into the sides of hills, or a stone with overlying topsoil, just like Emerald Plains. Flowerful Fields is only connected to the Emerald Plains Warren Complex to the south. Flowerful fields are more forested than the name implies, and most of the trees are fruit trees of some kind or host beneficial insect species. The Naturans of Flowerful Fields feel that they’re more connected to the land than other regions, but that’s what they all say."
+    },{
+        "Number": "42",
+        "Name": "Emerald plains",
+        "onMap": "Mid left",
+        "Habitat": "Grassland, farmland, prairie",
+        "Description": "Emerald plains is a vast region of flat grassland and rolling hills. It’s Natura’s largest continuous agricultural area, so large that its orchards, maize, and oatfields can be seen from space. The settlements are spread out and distant, and Naturans take trains to get from Tanglevine Forest to Bog Circle and Star Mountain. These trains run both above ground and below ground. In fact, most homes are below ground, connected to the Emerald Plains warren complex. The complex consists of roads and tunnels, and supports plumbing and hydroponics to the crops from below. "
+    },{
+        "Number": "43",
+        "Name": "Tanglewood Forest",
+        "onMap": "Lower mid left",
+        "Habitat": "Thick bramble forest",
+        "Description": "The brambles that cover this region grow as big as trees. Naturans here live in hallowed out thorns and trunks. The brambles, called tanglevines, are actually not native to Natura at all, and came from another planet in the instinct system: Trapst. These vines were a gift to Natura in the seventh age, and they have since grown out of control. Thankfully, they serve a valuable purpose: buffering the Pharrupt Wastes so it doesn’t spread further north. The vines are so dense in some places that travel through is nearly impossible. Especially with the rail guns hidden in the forest that are ready to blast Pharrupt ships out of the sky. The tanglevines have massive flowers that can be seen from low-Natura orbit as a sea of reds, pinks, and whites."
+    },{
+        "Number": "44",
+        "Name": "Ancient Ruins",
+        "onMap": "Central left, left of Acacia Savanna",
+        "Habitat": "Temperate forest, grassland",
+        "Description": "Ancient ruins is perhaps one of the oldest settlements in the world, with its oldest structures dating back to the Fourth Age. The buildings are constructed of white marble, bleached with thousands of years under the sun. Many buildings are just refurbished old buildings, and it isn’t built up layer-by-layer like Natura central is. This is because Ancient Ruins didn’t have continuous settlement. It was built around the Fourth Age, but abandoned and recently resettled after archaeological digs in the Eighth Age."
+    },{
+        "Number": "45",
+        "Name": "Ancient Grove",
+        "onMap": "Central left, just above Ancient Ruins",
+        "Habitat": "Temperate forest",
+        "Description": "These are some of the oldest trees on Natura, if not the oldest. Many are old fruit trees having regrown from shoots over and over again. These trees are highly respected and no Naturan may live here, only to pass through and pay respects."
+    },{
+        "Number": "46",
+        "Name": "Driftwood Island",
+        "onMap": "Central left, between Acacia Savanna and Ancient Ruins",
+        "Habitat": "Freshwater, temparate",
+        "Description": "A small, pebbly island in the Divinia river where driftwood tends to wash ashore. Although smaller than Desert Isle, there is a semi-permanent settlement there, though very small and consisting mostly of semi-aquatic river-dwelling Naturans. Beautiful driftwood carvings come from the settlement."
+    },{
+        "Number": "47",
+        "Name": "Mist Island",
+        "onMap": "Lower central left",
+        "Habitat": "Temperate rainforest, meadow",
+        "Description": "Mist island is nearly perpetually blanketed in thick fog. Massive standing stones dot the island, some with glowing runes. These stones are so old they’re thought to predate Naturan civilization. -All of it. What’s also unusual about the island is the foliage. A species of clover has evolved to grow to the size of trees. Other species carpet the island as well. There is a small community that lives there, and its economy is built upon panning for gold and silver. There is said to be a vast treasure buried somewhere on the island, and generations of treasure hunts have tried and failed to find it. This region also includes the Mist Island peninsula."
+    },{
+        "Number": "48",
+        "Name": "Bird Island",
+        "onMap": "Central left, small, between a larger island and the mainland, next to Mist Island",
+        "Habitat": "Tropical",
+        "Description": "This island is possibly entirely moss and is floating. A great place for hide and seek."
+    },{
+        "Number": "49",
+        "Name": "Syvash Island",
+        "onMap": "Central left, largest, topmost island within Soda Sea",
+        "Habitat": "Marsh",
+        "Description": "A marshy island covered in moss and old rusting structures from the early seventh age. An old carnival rusts here as well. A decent population of Naturans live here, and the shops are full of strange shells that live in the brackish waters and tide pools of the island. The island also has many species of mushrooms, many of which are endemic. Syvash island has a fungi forest, where mushrooms grow as tall as trees and live for hundreds of years. Mushrooms grow so densely here that they often grow on top of each other, and plants grow on top of them as well. The mushroom forest is thicker here than the East Woods, the only other place with a true mushroom forest."
+    },{
+        "Number": "50",
+        "Name": "Ash Island",
+        "onMap": "Central left, where river first enters inland sea",
+        "Habitat": "Grassland",
+        "Description": "Fire is a constant on this island, and it’s usually gray with ash, hence the name. The population here is small and exists in the center of the island in a large sandy pit, with the whole area surrounded by a stone wall."
+    },{
+        "Number": "51",
+        "Name": "Alpha Island",
+        "onMap": "Middle of the three largest islands in the center left",
+        "Habitat": "Tropical rainforest, scrubland, desert",
+        "Description": "Half jungle, half desert, Alpha Island is an ancient place of contrasts. The two nations that live there have a tense relationship. One lives in the jungles, and the other lives in the desert. Neither can decide where one territory ends and the other begins. Yes, there are Naturans living in the buffer zone too. They also think of themselves as their own nation. The other two don’t recognize them, and that’s because they want the natural resources underneath."
+    },{
+        "Number": "52",
+        "Name": "Darkwood Island",
+        "onMap": "Bottom middle, left of Lost Stronghold, below Crystal Dunes",
+        "Habitat": "Rainforest",
+        "Description": "A densely forested, swampy jungle island where it's always thunderstorming or at the very least raining. Buildings are carved into the thick trees, and buttery golden light shines from windows and lanterns. "
+    },{
+        "Number": "53",
+        "Name": "Lost Stronghold",
+        "onMap": "Bottom middle, left of Bamboo Hills",
+        "Habitat": "Rainforest",
+        "Description": "Lost Stronghold, not to be confused for Hidden Temple, is also a jungle ruin. However, the jungle is less dense here and settlements consist of platforms and treehouses that hang in the canopy, more similar to Red Woods in this way. The ruins are mostly left alone, with a few archaeological digs. The resettlement is newer, but the ruins are older than those in Hidden Temple, dating back not only to the fourth age, but the third age as well. The dawn of Naturan civilization could have happened here."
+    },{
+        "Number": "54",
+        "Name": "Soda Sea",
+        "onMap": "Lower middle",
+        "Habitat": "Semi-inland sea",
+        "Description": "Slightly saltier than the Great Natura Ocean. It has multiple islands within it, and the Divinia River drains into it from Natura Lake. Soda Sea is actually shallower than expected. It has a max depth of around 2500 feet and an average depth of 350 feet, which is slightly deeper than the smaller Natura Lake. Many Naturans live in the Soda Sea, but it isn’t as populated as the lake due to its salinity. There are extensive mining activities beneath the waves, as well as a strict quarantine zone around the Pharrupt Wastes region, which unfortunately restricts access to more resources. The soldiers outnumber the miners in the lake. More and more Naturans are falling ill to the pollution from the wastes, despite the distance… but what the higher ups don’t want the workers to know is that the pollution is coming from their mining activities and the toxic metals leaching into the water."
+    },{
+        "Number": "55",
+        "Name": "Base Camp",
+        "onMap": "Bottom left, above purple area, but right of the thorny area",
+        "Habitat": "Temperate grassland to temperate forest",
+        "Description": "As the reach of the Pharrupts grows, the Exclusion Zone restricts ground movement further up the peninsula. Tanglevines snake through the woods, guarding the terrain. Under the waves, aquatic naturans also work to keep the invaders at bay. This is the front lines of the battle for the planet."
+    },{
+        "Number": "56",
+        "Name": "Sulfur Island",
+        "onMap": "Central right, adjacent to Lava Island",
+        "Habitat": "Volcanic",
+        "Description": "Sulphur Island is a small, volcanic Island recently created by Lava Island. It’s completely uninhabitable and covered in sulfur lakes."
+    },{
+        "Number": "57",
+        "Name": "Windour Island",
+        "onMap": "Lower Right, small, right of Bamboo Hills",
+        "Habitat": "Steppe",
+        "Description": "Windour Island is a small, wind-blasted island just off the coast of Bamboo Hills. It’s a mostly grassy island, but there are a few short trees and bamboo stalks that cling to the rocks. Speaking of rocks, they are made of basalt, and are column-shaped and hexagonal due to an ancient volcanic eruption. It’s mostly uninhabited, but wind chimes brought by visitors echo in the ever-present wind."
+    },{
+        "Number": "58",
+        "Name": "East Woods",
+        "onMap": "Central right, adjacent to Natura Central",
+        "Habitat": "Temperate forest",
+        "Description": "The East Woods is a dense, temperate to sub-tropical region. Many smaller Naturans live here, especially in trees and apartments carved into the trees. (A reminder that trees on Natura tend to grow larger than they do on Earth.) The East Woods is one of the oldest forests on the planet, and much of it remains untouched, too dense to penetrate. A part of the East Woods is the Fungi Forest, which has massive fungi instead of trees. The only other place that has fungi this big is Syvash Island, which is on the other side of the world and convergently evolved giant mushrooms."
+    },{
+        "Number": "59",
+        "Name": "Underground Town",
+        "onMap": "Top left, very small marking on the map for the cave entrance, above Natura Lake, left of Alpine Heights",
+        "Habitat": "Cave",
+        "Description": "Underground Town is not actually just one town; it’s a complex of tunnels, caverns, and caves that run all over the Natura supercontinent. You can practically get anywhere from Underground Town if you take the right turns. Underground Town hosts an entire city in its largest caves under the western Impassible Mountains near Alpine Heights, which runs from floor to ceiling. Crystal veins shimmer in the walls. From the city there is a high-speed subway system, which goes to various places, such as Emerald Planes, Natura Central, Icy Barrens, Hidden Temple, and even as far as Sheer City, Crystal Dunes, and Bamboo Hills. These tunnels are everywhere. The Pharrupts may have figured this out. Underground Town was first founded at the end of the Fifth Age, when Naturans were fleeing the apocalypse. Some of the oldest places have been abandoned though, so there are massive complexes of ruins."
+    },{
+        "Number": "60",
+        "Name": "Pharrupt Wastes",
+        "onMap": "Bottom left",
+        "Habitat": "Terraformed alien wasteland",
+        "Description": "The Pharrupt Wastes can be described as poisonous badlands in the Naturan sense, but to the Pharrupts, it’s terraformed. The entire lower portion of the supercontinent used to be covered in a vast, rugged forest. Now, the earth is eroded, cracked, and purple. Trees only exist as blackened, petrified husks. Pools and streams of green and purple sludge bubble forth from fissures and replace rivers and ponds. New flora are either black and thorny or purple and slimy. Some plants have eyes, such as the Pha brambles and Pha sunflowers. Some sludge has eyes as well. It oozes across the landscape, consuming slow-crawling invertebrates. The Pharrupt wastes look like the Pharrupt’s homeworld, Venellum. The Pharrupts have built factories, laboratories, hangars, and docking bays in black stone and metal. They bring in more ships, manufacture machines, weapons, chemicals, and other materials to bioengineer and study Natura. The Pharrupts are attempting to get the wastes to spread, but the native Naturan life fights back. The only thing blocking it to the south are the Terminal Mountains and Natura’s frozen south pole."
+    },{
+        "Number": "None",
+        "Name": "The Core",
+        "onMap": "Not on map",
+        "Habitat": "Crystal cave",
+        "Description": "Beneath the Divinia Mountains, sits the core. The structure is a mass of Elasmidite crystals. Its presence close to the surface makes it vulnerable to those who’d want to steal or harness its power."
+    }
+]

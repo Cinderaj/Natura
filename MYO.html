@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="naturastyle.css">
+    <title>Randomly Generated Naturan</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 8px;
+        }
+
+        .side {
+
+            background-color: rgb(149, 213, 243);
+            padding: 20px;
+            flex: 5%;
+        }
+
+        .side a {
+            color: white;
+            padding: 14px 50px;
+            text-decoration: none;
+            font-size: 30px;
+            font-weight: bold;
+
+        }
+
+        .side a:hover {
+            background-color: rgb(190, 223, 239)
+        }
+
+        .main {
+            background-color: rgb(157, 224, 81);
+            padding: 20px;
+            flex: 70%;
+        }
+
+        @media screen and (max-width: 700px) {
+            .row {
+                flex-direction: column
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <header>
+        <div style="margin-top:20px; margin-bottom: 20px; padding: 10px;">
+            <h1>Natura</h1>
+        </div>
+    </header>
+
+    <div class="navbar">
+        <a href="Naturahome.html">Home</a>
+        <a href="Naturalore_Biology.html">Lore</a>
+        <a href="NaturaMAP.html">Map</a>
+        <a href="Naturastory.html">Story Preview</a>
+    </div>
+
+    <div class="row">
+
+        <div class="side">
+            <h2 style="color:white;">Random</h2> <br><br>
+            <a href="Form.html">Form</a> <br><br>
+        </div>
+
+
+        <div class="main">
+        <div>
+            <h2>Randomly Generated Naturan Character!</h2>
+            <p style="font-weight: bold;">Animal Counterpart:</p><p id="Animal">Animal</p>
+            <p style="font-weight: bold;">Gender:</p><p id="Gender">Gender</p>
+            <p style="font-weight: bold;">Personality:</p><p id="Personality">Personality</p>
+            <p style="font-weight: bold;">Time Period:</p><p id="Time">Time Period</p>
+            <p style="font-weight: bold;">Location:</p><p id="Location">Location</p>
+            <p style="font-weight: bold;">Style:</p><p id="Style">Style</p>
+            <p style="font-weight: bold;">Magic:</p><p id="Magic">Magic</p>
+
+            <button id="Generate">Generate Another</button>
+            <script src="Generate.js"></script>
+        </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>You can contact me on <a href="https://toyhou.se/Cinderaj">Toyhouse</a>, where my Naturan
+            characters are stored!
+        <p>
+    </footer>
+
+</body>
+
+</html>

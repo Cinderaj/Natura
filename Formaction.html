@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="naturastyle.css">
+    <title>Your Naturan</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 8px;
+        }
+
+        .side {
+
+            background-color: rgb(149, 213, 243);
+            padding: 20px;
+            flex: 5%;
+        }
+
+        .side a {
+            color: white;
+            padding: 14px 50px;
+            text-decoration: none;
+            font-size: 30px;
+            font-weight: bold;
+
+        }
+
+        .side a:hover {
+            background-color: rgb(190, 223, 239)
+        }
+
+        .main {
+            background-color: rgb(157, 224, 81);
+            padding: 20px;
+            flex: 70%;
+        }
+
+        @media screen and (max-width: 700px) {
+            .row {
+                flex-direction: column
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <header>
+        <div style="margin-top:20px; margin-bottom: 20px; padding: 10px;">
+            <h1>Natura</h1>
+        </div>
+    </header>
+
+    <div class="navbar">
+        <a href="Naturahome.html">Home</a>
+        <a href="Naturalore_Biology.html">Lore</a>
+        <a href="NaturaMAP.html">Map</a>
+        <a href="Naturastory.html">Story Preview</a>
+    </div>
+
+    <div class="row">
+
+        <div class="side">
+            <a href="MYO.html">Random</a> <br><br>
+            <a href="Form.html">Form</a> <br><br>
+        </div>
+
+
+        <div class="main">
+            <div>
+                <h2>Your Character:</h2>
+
+                <p id="oc"></p>
+
+                <script>
+                    const urlParams = new URLSearchParams(window.location.search);
+                    const nam = urlParams.get("name");
+                    const ani = urlParams.get("animal");
+                    const gender = urlParams.get("gender");
+                    const pers = urlParams.get("personality");
+                    const appe = urlParams.get("appearance");
+                    const ti = urlParams.get("time");
+                    const locat = urlParams.get("location");
+                    const bio = urlParams.get("bio");
+
+
+                    document.getElementById("oc").innerHTML =
+                        nam + " is a/an " + gender + " " + ani + " Naturan from the " + ti + " and calls " + locat + " home. " + "<br>"
+                        + nam + "'s personality: " + pers  + "<br>" + nam + "'s appearance: " + appe + "<br> Bio: " + bio
+
+                </script>
+
+            </div>
+        </div>
+
+        <footer>
+            <p>You can contact me on <a href="https://toyhou.se/Cinderaj">Toyhouse</a>, where my Naturan
+                characters are stored!
+            <p>
+        </footer>
+
+</body>
+
+</html>

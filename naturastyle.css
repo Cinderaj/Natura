@@ -1,0 +1,139 @@
+body {
+    background-image: url(solarpunk.jpg);
+    background-size: 105%;
+    background-repeat: repeat-y;
+    background-color: rgb(157, 224, 81);
+    justify-content: center;
+}
+
+.navbar {
+    background-color: rgb(149, 213, 243);
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin-inline: auto;
+}
+
+.navbar a {
+    color: white;
+    padding: 14px 50px;
+    text-decoration: none;
+    font-size: 40px;
+    font-weight: bold;
+
+}
+
+.navbar a:hover {
+    background-color: rgb(190, 223, 239);
+}
+
+header {
+    background-color: rgb(157, 224, 81);
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin-inline: auto;
+
+}
+
+h1 {
+    color: darkolivegreen;
+    padding: 50px;
+    font-size: 5vw;
+}
+
+h1,
+h2,
+h3,
+section,
+footer,
+.navbar,
+div {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+section {
+    background-color: rgb(157, 224, 81);
+    color: darkolivegreen;
+    padding: 40px;
+    width: fit-content;
+    margin: auto;
+}
+
+div {
+    background-color: rgb(183, 235, 124);
+    padding: 50px;
+    width: auto;
+}
+
+h2 {
+    font-size: 40px;
+    color: darkolivegreen;
+}
+
+h3 {
+    font-size: 25px;
+    color: darkolivegreen;
+}
+
+p {
+    font-size: 20px;
+    color: darkolivegreen;
+}
+
+footer {
+    padding: 20px;
+    margin-top: 30px;
+    background-color: rgb(157, 224, 81);
+    font-size: 20px;
+    color: darkolivegreen
+}
+
+table,
+td {
+    border-collapse: collapse;
+    border: 2px solid white;
+    margin: auto;
+    padding: 15px;
+    background-color: rgb(213, 236, 186);
+    color: darkolivegreen;
+}
+
+thead {
+    font-weight: bold;}
+
+ul,
+ol,
+li {
+    list-style-position: inside;
+    color: darkolivegreen;
+}
+
+ul {
+    list-style-type: square;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.container img {
+    height: auto;
+    flex: 1 1 auto;
+    object-fit: cover;
+}
+
+@media screen and (max-width: 700px) {
+
+    .navbar,
+    header,
+    footer,
+    section,
+    div {
+        flex-direction: column
+    }
+}

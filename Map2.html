@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="naturastyle.css">
+    <title>Natura Map</title>
+    <style>
+        .container img {
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+        <div style="margin-top:20px; margin-bottom: 20px; padding: 10px;">
+            <h1>Natura</h1>
+        </div>
+    </header>
+
+    <div class="navbar">
+        <a href="Naturahome.html">Home</a>
+        <a href="Naturalore_Biology.html">Lore</a>
+        <a href="MYO.html">Make Your Own</a>
+        <a href="Naturastory.html">Story Preview</a>
+
+    </div>
+
+    <section>
+        <div class="container">
+            <img src="Naturamapkey.jpg" width="1000" height="700" alt="World map of Natura with number key">
+        </div>
+        <div>
+            <button onclick="window.location.href='NaturaMAP.html'">Full View</button>
+        </div>
+
+        <div>
+            <h2>Locations: </h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Number Key</th>
+                        <th>Location</th>
+                        <th>Place on Map</th>
+                        <th>Habitat</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody id="placeTable">
+
+                </tbody>
+
+            </table>
+        </div>
+    </section>
+
+    <script>
+        function displayPlaces() {
+            const map = "places.json"
+            fetch(map)
+                .then(function (response) {
+                    return response.json();
+                })
+                .then(function (places) {
+                    fillTable(places);
+                })
+                .catch(function (error) {
+                    console.error('Error fetching or parsing JSON:', error);
+                });
+        }
+
+        function fillTable(places) {
+            const tableBody = document.getElementById('placeTable');
+
+            for (let i = 0; i < places.length; i++) {
+                const place = places[i];
+
+                const row = document.createElement('tr');
+
+                const numberCell = document.createElement('td');
+                numberCell.textContent = place.Number;
+
+                const nameCell = document.createElement('td');
+                nameCell.textContent = place.Name;
+
+                const locationCell = document.createElement('td');
+                locationCell.textContent = place.onMap;
+
+                const habitatCell = document.createElement('td');
+                habitatCell.textContent = place.Habitat;
+
+                const descCell = document.createElement('td');
+                descCell.textContent = place.Description;
+
+                row.appendChild(numberCell);
+                row.appendChild(nameCell);
+                row.appendChild(locationCell);
+                row.appendChild(habitatCell);
+                row.appendChild(descCell);
+
+                tableBody.appendChild(row);
+            }
+        }
+        displayPlaces();
+    </script>
+
+    <footer>
+        <p>You can contact me on <a href="https://toyhou.se/Cinderaj">Toyhouse</a>, where my Naturan characters are
+            stored!
+        <p>
+    </footer>
+
+</body>
+
+</html>
